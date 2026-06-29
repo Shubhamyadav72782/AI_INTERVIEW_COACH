@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Report | AI Interview Coach</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎉 Interview Completed</h1>
+
+    <p class="center">
+        Congratulations! Your AI interview has been completed successfully.
+    </p>
+
+    <hr>
+
+    <!-- Score Card -->
+
+    <div class="dashboard-card">
+
+        <h2>📊 Overall Score</h2>
+
+        <h1 style="font-size:50px;color:#2563EB;">
+
+            {{ score }} / {{ total }}
+
+        </h1>
+
+        <h2>
+
+            {{ percentage }}%
+
+        </h2>
+
+        <h3>
+
+            {{ performance }}
+
+        </h3>
+
+    </div>
+
+    <br>
+
+    <!-- Summary -->
+
+    <div class="dashboard-card">
+
+        <h2>📋 Interview Summary</h2>
+
+        <table style="width:100%;font-size:18px;">
+
+            <tr>
+                <td><strong>Total Marks</strong></td>
+                <td>{{ total }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Marks Obtained</strong></td>
+                <td>{{ score }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Percentage</strong></td>
+                <td>{{ percentage }}%</td>
+            </tr>
+
+            <tr>
+                <td><strong>Performance</strong></td>
+                <td>{{ performance }}</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <br>
+
+    <!-- Suggestions -->
+
+    <div class="dashboard-card">
+
+        <h2>💡 AI Suggestions</h2>
+
+        {% if percentage >= 80 %}
+
+        <p>
+            ✅ Excellent performance! You have a strong understanding of technical concepts.
+            Keep practicing advanced interview questions.
+        </p>
+
+        {% elif percentage >= 60 %}
+
+        <p>
+            👍 Good job! Focus on improving problem-solving and explaining concepts more clearly.
+        </p>
+
+        {% else %}
+
+        <p>
+            📚 Practice more Java, DBMS, OOP, DSA and Mock Interviews.
+            Consistent practice will improve your confidence.
+        </p>
+
+        {% endif %}
+
+    </div>
+
+    <br>
+
+    <div class="center">
+
+        <a href="/generate_pdf">
+
+            <button>
+
+                📄 Download PDF Report
+
+            </button>
+
+        </a>
+
+        <br><br>
+
+        <a href="/dashboard">
+
+            <button>
+
+                🏠 Back to Dashboard
+
+            </button>
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

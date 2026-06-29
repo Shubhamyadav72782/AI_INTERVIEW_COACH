@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Interview</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🤖 AI Mock Interview</h1>
+
+<h2>{{ role }}</h2>
+
+<hr>
+
+{% for question in questions %}
+
+<div class="question">
+
+<h3>
+Question {{ loop.index }}
+</h3>
+
+<p>
+
+{{ question }}
+
+</p>
+
+<form action="/evaluate_answer" method="POST">
+
+<input
+type="hidden"
+name="question"
+value="{{ question }}">
+
+<label>Your Answer</label>
+
+<textarea
+
+name="answer"
+
+rows="6"
+
+required
+
+placeholder="Write your answer here...">
+
+</textarea>
+
+<br><br>
+
+<button type="submit">
+
+Evaluate Answer
+
+</button>
+
+</form>
+
+</div>
+
+<br>
+
+{% endfor %}
+
+<a href="/dashboard">
+
+<button>
+
+⬅ Dashboard
+
+</button>
+
+</a>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | AI Interview Coach</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🤖 AI Interview Coach</h1>
+
+    <h2>Welcome, {{ session["user"] }} 👋</h2>
+
+    <p class="center">
+        Improve your interview skills with AI.
+    </p>
+
+    <hr>
+
+    <div class="dashboard-grid">
+
+        <div class="dashboard-card">
+
+            <h3>📄 Resume Analysis</h3>
+
+            <p>
+                Upload your resume and get AI feedback.
+            </p>
+
+            <form action="/upload_resume"
+                  method="POST"
+                  enctype="multipart/form-data">
+
+                <input
+                    type="file"
+                    name="resume"
+                    accept=".pdf"
+                    required>
+
+                <br><br>
+
+                <button type="submit">
+                    Upload Resume
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <div class="dashboard-card">
+
+            <h3>🎤 Mock Interview</h3>
+
+            <p>
+                Generate AI interview questions.
+            </p>
+
+            <form action="/generate_questions"
+                  method="POST">
+
+                <select
+                    name="job_role"
+                    required>
+
+                    <option value="">
+                        Select Job Role
+                    </option>
+
+                    <option>Java Developer</option>
+                    <option>Backend Developer</option>
+                    <option>Frontend Developer</option>
+                    <option>Full Stack Developer</option>
+                    <option>Python Developer</option>
+                    <option>Data Scientist</option>
+                    <option>AI Engineer</option>
+
+                </select>
+
+                <br><br>
+
+                <button type="submit">
+
+                    Start Interview
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="dashboard-grid">
+
+        <div class="dashboard-card">
+
+            <h3>📊 Progress</h3>
+
+            <p>
+                Resume Analysis ✔
+            </p>
+
+            <p>
+                Interview Questions ✔
+            </p>
+
+            <p>
+                AI Evaluation ✔
+            </p>
+
+            <p>
+                Report 🔄 Coming Soon
+            </p>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <h3>🚀 Upcoming Features</h3>
+
+            <ul>
+
+                <li>Overall Interview Score</li>
+
+                <li>PDF Report</li>
+
+                <li>Voice Interview</li>
+
+                <li>Performance Dashboard</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <br>
+
+    <div class="center">
+
+        <a href="/logout">
+
+            <button>
+
+                Logout
+
+            </button>
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

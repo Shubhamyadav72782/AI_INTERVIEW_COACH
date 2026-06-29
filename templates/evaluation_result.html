@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Answer Evaluation</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 AI Answer Evaluation</h1>
+
+    <p class="center">
+        Your answer has been evaluated by AI.
+    </p>
+
+    <hr>
+
+    <div class="analysis">
+
+        {{ result | safe }}
+
+    </div>
+
+    <br><br>
+
+    <div class="center">
+
+     <a href="/next_question">
+
+      <button>
+
+          Next Question →
+
+        </button>
+
+        </a>
+
+    </div>
+    </div>
+
+</div>
+
+</body>
+</html>

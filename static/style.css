@@ -1,0 +1,450 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#4F46E5,#2563EB);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.container{
+
+    width:900px;
+
+    max-width:100%;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:40px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+
+}
+
+h1{
+
+    text-align:center;
+
+    color:#1E3A8A;
+
+    margin-bottom:20px;
+
+}
+
+h2{
+
+    color:#2563EB;
+
+    margin-top:20px;
+
+    margin-bottom:15px;
+
+}
+
+h3{
+
+    color:#374151;
+
+    margin-bottom:15px;
+
+}
+
+p{
+
+    color:#555;
+
+    line-height:1.8;
+
+}
+
+label{
+
+    display:block;
+
+    margin-top:18px;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+}
+
+input,
+select{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+}
+
+input:focus,
+select:focus{
+
+    outline:none;
+
+    border-color:#2563EB;
+
+}
+
+button{
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-2px);
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+hr{
+
+    margin:30px 0;
+
+}
+
+pre{
+
+    white-space:pre-wrap;
+
+    word-wrap:break-word;
+
+    background:#F3F4F6;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    line-height:1.8;
+
+    border-left:6px solid #2563EB;
+
+}
+
+.analysis{
+
+    background:#F8FAFC;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    border-left:6px solid #2563EB;
+
+    line-height:1.9;
+
+    white-space:pre-wrap;
+
+}
+
+.question{
+
+    background:#F9FAFB;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    border-radius:12px;
+
+    border-left:5px solid #2563EB;
+
+}
+
+.success{
+
+    color:green;
+
+}
+
+.error{
+
+    color:red;
+
+}
+
+.center{
+
+    text-align:center;
+
+}
+
+@media(max-width:768px){
+
+.container{
+
+width:100%;
+
+padding:25px;
+
+}
+
+}
+
+.analysis{
+
+    background:#F8FAFC;
+
+    border-left:6px solid #2563EB;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    line-height:1.9;
+
+    font-size:16px;
+
+    color:#374151;
+
+    white-space:pre-wrap;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.analysis h2,
+.analysis h3{
+
+    color:#1D4ED8;
+
+    margin-top:20px;
+
+}
+
+.center{
+
+    text-align:center;
+
+}
+
+textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    border:1px solid #ccc;
+
+    resize:vertical;
+
+    font-size:15px;
+
+    margin-top:10px;
+
+}
+
+textarea:focus{
+
+    outline:none;
+
+    border-color:#2563EB;
+
+}
+
+.question{
+
+    background:#ffffff;
+
+    border-left:6px solid #2563EB;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.question h3{
+
+    color:#1D4ED8;
+
+    margin-bottom:15px;
+
+}
+
+.question p{
+
+    font-size:17px;
+
+    margin-bottom:20px;
+
+    color:#333;
+
+    font-weight:500;
+
+}
+
+
+.question{
+
+background:#fff;
+
+padding:25px;
+
+margin-bottom:30px;
+
+border-radius:15px;
+
+box-shadow:0px 5px 15px rgba(0,0,0,.1);
+
+border-left:6px solid #2563EB;
+
+}
+
+.question h3{
+
+color:#2563EB;
+
+margin-bottom:15px;
+
+}
+
+.question p{
+
+font-size:18px;
+
+line-height:1.7;
+
+margin-bottom:20px;
+
+}
+
+textarea{
+
+width:100%;
+
+padding:15px;
+
+border-radius:10px;
+
+border:1px solid #ccc;
+
+resize:vertical;
+
+font-size:15px;
+
+}
+
+textarea:focus{
+
+outline:none;
+
+border-color:#2563EB;
+
+}
+
+
+.dashboard-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+
+gap:25px;
+
+margin-top:25px;
+
+}
+
+.dashboard-card{
+
+background:white;
+
+padding:25px;
+
+border-radius:15px;
+
+box-shadow:0px 8px 20px rgba(0,0,0,.08);
+
+border-top:5px solid #2563EB;
+
+transition:.3s;
+
+}
+
+.dashboard-card:hover{
+
+transform:translateY(-5px);
+
+}
+
+.dashboard-card h3{
+
+color:#2563EB;
+
+margin-bottom:15px;
+
+}
+
+.dashboard-card p{
+
+margin-bottom:10px;
+
+}
+
+.dashboard-card ul{
+
+padding-left:20px;
+
+}
+
+.dashboard-card li{
+
+margin-bottom:10px;
+
+}

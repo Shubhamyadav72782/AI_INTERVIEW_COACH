@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Interview</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🤖 AI Interview</h1>
+
+<h2>{{ role }}</h2>
+
+<p>
+
+Question {{ number }} / {{ total }}
+
+</p>
+
+<hr>
+
+<div class="question-card">
+
+<h3>
+
+{{ question }}
+
+</h3>
+
+<form action="/evaluate_answer"
+
+method="POST">
+
+<input
+
+type="hidden"
+
+name="question"
+
+value="{{ question }}">
+
+<label>
+
+Your Answer
+
+</label>
+
+<textarea
+
+name="answer"
+
+rows="8"
+
+required>
+
+</textarea>
+
+<br><br>
+
+<button>
+
+Submit Answer
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
